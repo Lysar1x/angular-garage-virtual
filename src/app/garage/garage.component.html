@@ -1,0 +1,19 @@
+<h2>Mi Garage Virtual</h2>
+
+<div *ngIf="vehiculos.length === 0">
+  <p>No hay vehículos en el garage.</p>
+</div>
+
+<div *ngFor="let vehiculo of vehiculos">
+  <div class="card">
+    <h3>{{ vehiculo.marca }} {{ vehiculo.modelo }}</h3>
+    <p>Color: {{ vehiculo.color }}</p>
+    <p>Estado: {{ vehiculo.encendido ? 'Encendido' : 'Apagado' }}</p>
+
+    <button (click)="vehiculo.encender()">Encender</button>
+    <button (click)="vehiculo.apagar()">Apagar</button>
+    <button (click)="vehiculo.acelerar()">Acelerar</button>
+
+    <p *ngIf="vehiculo.puertas">Puertas: {{ vehiculo.puertas }}</p>
+  </div>
+</div>
