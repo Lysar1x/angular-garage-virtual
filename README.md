@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # GarageVirtual
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.2.
@@ -57,3 +58,7 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+=======
+# angular-garage-virtual
+Simulador de vehículos virtual desarrollado con Angular. Este proyecto sirve como demostración práctica de los pilares de la POO: Herencia, Encapsulamiento y Polimorfismo.
+>>>>>>> 2de559735c1c6b44613f04ef8fa088f8b2bb6c3f
